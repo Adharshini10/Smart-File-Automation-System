@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>File Automation App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="box">
+
+    <h1>Smart File Automation System</h1>
+
+    <!-- UPLOAD + SORT + LOGS -->
+    <form method="POST" enctype="multipart/form-data">
+
+        <input type="file" name="files" multiple>
+
+        <button name="upload">Upload</button>
+        <button name="sort">Sort Files</button>
+        <button name="logs">View Logs</button>
+
+    </form>
+
+    <hr>
+
+    <!-- RENAME -->
+    <form method="POST">
+
+        <input type="text" name="old_name" placeholder="Old filename (example.png)">
+        <input type="text" name="new_name" placeholder="New name (example: file1)">
+
+        <button name="rename">Rename</button>
+
+    </form>
+
+    <hr>
+
+    <div class="output">
+        <pre>{{ message }}</pre>
+    </div>
+
+</div>
+
+</body>
+</html>
