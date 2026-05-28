@@ -378,3 +378,10 @@ Renamed: photo.png → myphoto.png
 # Author
 
 Developed as a Python automation project using Flask, HTML, and CSS.
+
+# Project Documentation (PDF)
+
+You can view the complete project report here:
+
+📄 Google Drive PDF Link:
+https://docs.google.com/document/d/168cUCtXYo8muomiunw-FjWNjydml0TKF3E94RJDpEtI/edit?usp=drive_link
